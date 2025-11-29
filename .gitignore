@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Output files
+*.json
+!package.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+report.json
