@@ -15,7 +15,7 @@ A lightweight Python tool that performs automated security configuration checks 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/linux-security-checker.git
+git clone https://github.com/Neder-h/linux-security-checker.git
 cd linux-security-checker
 
 # No dependencies required - uses Python 3 standard library only
